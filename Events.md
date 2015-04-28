@@ -8,3 +8,5 @@ After you have created your event, you will be taken to the event details page. 
 event-part-1.png  
 event-part-2.png  
 event-part-3.png  
+
+[Continue](https://github.com/OscarMarshall/elevent-client/wiki/Organizations)
