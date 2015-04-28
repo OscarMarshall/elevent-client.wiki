@@ -14,11 +14,11 @@ organizations-you-own.png
 
 Under “Edit Member Permissions,” you can choose a user and optionally, an event, and toggle the permissions. When finished, click save.  
 The permissions are as follows:  
-Organization-level:
+### Organization-level:
 - Edit/delete organization - user is an organization admin. He or she can control all aspects of the organization, including editing and deleting it.
 - Add/edit/delete events - user can add, edit, and delete all events under this organization.  
 
-Event-level:  
+### Event-level:  
 - Edit/delete - user can edit and delete event and all its properties (groups, activities, attendees). User can also check in attendees.
 - Check in - user can only check in attendees. He can view the event properties, but not edit them.
 edit-member-permissions-part-1.png  
