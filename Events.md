@@ -1,7 +1,3 @@
-# Elevent Solutions User Tutorial
-
-This tutorial takes you through some of the main features of Elevent Solutions.
-
 ## Event Creation
 On the events page, you can add a new event by navigating to the “Add” tab. Here, you can enter the basic details for your event. If you want to copy the details from an event you have held in the past, choose from the “Clone From” drop down menu.  
 add-an-event.png  
