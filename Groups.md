@@ -12,10 +12,10 @@ Next, select Assign Attendees. In the event attendees view, search for or scroll
 ![Attendees View](http://oscarmarshall.github.io/elevent-client/images/attendees.png)
 
 Return the event details page and click either the group name or the plus symbol under actions to start adding mandated activities. On the drop down, select the activity you would like to mandate.  
-group-part-1.png  
+![Mandate Activity Part 1](http://oscarmarshall.github.io/elevent-client/images/group-part-1.png)
 
 
 Click Add. The required activity now shows in the group’s activity list. The group’s attendees are automatically enrolled in the mandated activities, and they may not un-enroll unless the mandate is removed or the attendee is removed from the group.  
-group-part-2.png  
+![Mandate Activity Part 2](http://oscarmarshall.github.io/elevent-client/images/group-part-2.png)
 
 [Continue](https://github.com/OscarMarshall/elevent-client/wiki/Event-Registration)
