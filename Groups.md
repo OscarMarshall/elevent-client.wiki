@@ -4,7 +4,7 @@ This feature allows event organizers to group attendees into tracks with require
 
 To create a group, first navigate to the event you would like to edit and scroll down to the Groups section and click the Add button.  
 
-groups.png  
+![Event Details--Groups](http://oscarmarshall.github.io/elevent-client/images/groups.png)  
 
 Enter a name for the group and click the add button. You will see the group added to the list of groups below.  
 
@@ -17,5 +17,3 @@ group-part-1.png
 
 Click Add. The required activity now shows in the group’s activity list. The group’s attendees are automatically enrolled in the mandated activities, and they may not un-enroll unless the mandate is removed or the attendee is removed from the group.  
 group-part-2.png  
-
-[Continue](https://github.com/OscarMarshall/elevent-client/wiki/Event-Registration)
