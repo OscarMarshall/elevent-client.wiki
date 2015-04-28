@@ -1,4 +1,4 @@
-## User event registration
+## Event registration
 
 Explore events by clicking on the event tab, and then explore. You may browse the upcoming events or search for a specific event.  
 
