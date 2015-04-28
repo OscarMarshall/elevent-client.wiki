@@ -18,4 +18,6 @@ Once registered, you’ll be taken to the schedule page where you can choose whi
 
 ![Schedule page](http://oscarmarshall.github.io/elevent-client/images/schedule.png)
 
-To sign up for an activity just click “Add”. If the activity requires payment, you will have the option to add it to your cart, which will appear at the bottom of the screen. Here, you can enter card details if necessary, and confirm payment and add the activities to your schedule.
+To sign up for an activity just click “Add”. If the activity requires payment, you will have the option to add it to your cart, which will appear at the bottom of the screen. Here, you can enter card details if necessary, and confirm payment and add the activities to your schedule.  
+
+[Continue to Elevent Solutions!](http://elevent.solutions/)
