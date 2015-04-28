@@ -4,7 +4,7 @@ To be able to charge for events and activities, you must associate your organiza
 
 First, navigate to your owned organizations page, and click the “Edit” Button.  
 
-Once on the organization page, you’ll see a “Stripe Recipient ID” field. Enter the ID you received with your account. Or, alternatively, you can use the sample ID below.  
+Once on the organization page, you’ll see a “Stripe Recipient ID” field. Enter the ID you received with your account. Or, alternatively, you can use the sample ID `rp_15ckkYAE8aWo6JnfVCZGM82P`.  
 
 ![Edit an organization](http://oscarmarshall.github.io/elevent-client/images/edit-an-organization.png)
 
