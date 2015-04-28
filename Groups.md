@@ -9,7 +9,7 @@ To create a group, first navigate to the event you would like to edit and scroll
 Enter a name for the group and click the add button. You will see the group added to the list of groups below.  
 
 Next, select Assign Attendees. In the event attendees view, search for or scroll to the attendees you would like to add to your new group and assign the attendee by selecting the group in drop down box next to their name.  
-attendees.png  
+![Attendees View](http://oscarmarshall.github.io/elevent-client/images/attendees.png)
 
 Return the event details page and click either the group name or the plus symbol under actions to start adding mandated activities. On the drop down, select the activity you would like to mandate.  
 group-part-1.png  
