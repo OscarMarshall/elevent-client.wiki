@@ -2,7 +2,7 @@
 
 Navigate to your owned organizations page, and click the “Edit” Button.  
 
-Once on the organization page, you’ll see a “Stripe Recipient ID” field. If you want to charge for tickets to your event, we require that you have a Stripe Recipient ID. To create one go to https://stripe.com/ to create an account to get an ID. Alternatively, you can use the sample ID below.  
+Once on the organization page, you’ll see a “Stripe Recipient ID” field. If you want to charge for tickets to your event, we require that you have a Stripe Recipient ID. To create one, go to https://stripe.com/ to create an account to get an ID. Alternatively, you can use the sample ID below.  
 
 edit-an-organization.png  
 
