@@ -21,6 +21,7 @@ The permissions are as follows:
 
 ### Event-level:  
 - Edit/delete - user can edit and delete event and all its properties (groups, activities, attendees). User can also check in attendees.
-- Check in - user can only check in attendees. He can view the event properties, but not edit them.
+- Check in - user can only check in attendees. He can view the event properties, but not edit them.  
+
 edit-member-permissions-part-1.png  
 edit-member-permissions-part-2.png  
