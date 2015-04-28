@@ -17,3 +17,5 @@ group-part-1.png
 
 Click Add. The required activity now shows in the group’s activity list. The group’s attendees are automatically enrolled in the mandated activities, and they may not un-enroll unless the mandate is removed or the attendee is removed from the group.  
 group-part-2.png  
+
+[Continue](https://github.com/OscarMarshall/elevent-client/wiki/Event-Registration)
