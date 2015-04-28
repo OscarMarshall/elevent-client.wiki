@@ -13,6 +13,7 @@ First, go to your owned organizations, and click edit for the one you would like
 organizations-you-own.png  
 
 Under “Edit Member Permissions,” you can choose a user and optionally, an event, and toggle the permissions. When finished, click save.  
+
 The permissions are as follows:  
 ### Organization-level:
 - Edit/delete organization - user is an organization admin. He or she can control all aspects of the organization, including editing and deleting it.
