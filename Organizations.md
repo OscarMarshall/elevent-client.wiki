@@ -1,8 +1,10 @@
 ## Organizations with payments
 
-Navigate to your owned organizations page, and click the “Edit” Button.  
+To be able to charge for events and activities, you must associate your organization with a Stripe account at <https://stripe.com/>. Then, you must add your Stripe Recipient ID to your organization.   
 
-Once on the organization page, you’ll see a “Stripe Recipient ID” field. If you want to charge for tickets to your event, we require that you have a Stripe Recipient ID. To create one, go to <https://stripe.com/> to create an account to get an ID. Alternatively, you can use the sample ID below.  
+First, navigate to your owned organizations page, and click the “Edit” Button.  
+
+Once on the organization page, you’ll see a “Stripe Recipient ID” field. Enter the ID you received with your account. Or, alternatively, you can use the sample ID below.  
 
 ![Edit an organization](http://oscarmarshall.github.io/elevent-client/images/edit-an-organization.png)
 
