@@ -25,3 +25,5 @@ The permissions are as follows:
 
 edit-member-permissions-part-1.png  
 edit-member-permissions-part-2.png  
+
+[Continue](https://github.com/OscarMarshall/elevent-client/wiki/Groups)
